@@ -1,4 +1,5 @@
 ---
+license: apache-2.0
 library_name: onnx
 pipeline_tag: image-to-text
 tags:
@@ -41,6 +42,10 @@ The repository contains a training summary and inference artifacts. Training dat
 
 ## Provenance
 
-The weights and character vocabulary derive from [PaddlePaddle en PP-OCRv5 mobile recognition](https://huggingface.co/PaddlePaddle/en_PP-OCRv5_mobile_rec), Apache License 2.0. The exported model incorporates task-specific fine-tuning and quantization. The included license file covers the upstream material.
+The weights and character vocabulary derive from [PaddlePaddle en PP-OCRv5 mobile recognition](https://huggingface.co/PaddlePaddle/en_PP-OCRv5_mobile_rec), Apache License 2.0. The exported model incorporates task-specific fine-tuning and quantization.
 
 [GitHub project](https://github.com/imsobluu/english-line-ocr)
+
+## License
+
+The code and model weights are licensed under the [Apache License 2.0](https://huggingface.co/imsobluu/english-line-ocr/blob/main/LICENSE). Third-party materials retain their respective licenses.
