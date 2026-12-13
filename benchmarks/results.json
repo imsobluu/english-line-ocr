@@ -1,0 +1,11 @@
+{
+  "status": "experimental",
+  "evaluation": "233/259 exact matches on template labels. Development groups were reused. General transcription error remains unmeasured.",
+  "variants": {
+    "qat": {
+      "bytes": 2198929,
+      "graph_sha256": "ce10efb2066278d4f83404377d2134919ca278bef4e246c25025f95c5678bcc7",
+      "source_sha256": "0134cfcb70039add7773db2d33847d8d78788f1265a040dde2c04885df819723"
+    }
+  }
+}
